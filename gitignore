@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+torchvision_CIFAR_dataset/
+data/
+
+*.pth
+
+
+CIFAR_model_logs/
+logs/
+
+.vscode/
+
+.DS_Store
